@@ -1,0 +1,154 @@
+{
+  "quotes": [
+    {
+      "anime": "Naruto",
+      "frases": [
+        {
+          "texto": "Se você não gosta do seu destino, não aceite. Em vez disso, \ntenha a coragem de mudá-lo do jeito que você quer.",
+          "categoria": "motivacional",
+          "autor": "Naruto Uzumaki"
+        },
+        {
+          "texto": "Enquanto você não desistir, o sonho continuará vivo.",
+          "categoria": "motivacional",
+          "autor": "Naruto Uzumaki"
+        },
+        {
+          "texto": "Quando penso em você, não importa quão doloroso seja, \neu quero estar com você.",
+          "categoria": "amor",
+          "autor": "Hinata Hyuga"
+        },
+        {
+          "texto": "Você é minha razão de lutar, o meu lugar seguro.",
+          "categoria": "amor",
+          "autor": "Naruto Uzumaki"
+        },
+        {
+          "texto": "Até os Hokages têm que usar a privada, sabia?",
+          "categoria": "engraçada",
+          "autor": "Naruto Uzumaki"
+        }
+      ]
+    },
+    {
+      "anime": "One Piece",
+      "frases": [
+        {
+          "texto": "Eu não quero conquistar nada. Só acho que a pessoa com \nmais liberdade no mundo é o Rei dos Piratas!",
+          "categoria": "motivacional",
+          "autor": "Monkey D. Luffy"
+        },
+        {
+          "texto": "Não importa quão difícil ou impossível seja, \nnunca perca de vista o seu objetivo.",
+          "categoria": "motivacional",
+          "autor": "Roronoa Zoro"
+        },
+        {
+          "texto": "Mesmo que eu não saiba nada sobre o mar, \neu sei que quero navegar com você.",
+          "categoria": "amor",
+          "autor": "Nami"
+        },
+        {
+          "texto": "O amor é como o oceano, profundo e sem fim.",
+          "categoria": "amor",
+          "autor": "Sanji"
+        },
+        {
+          "texto": "Se não tiver carne, não é refeição!",
+          "categoria": "engraçada",
+          "autor": "Monkey D. Luffy"
+        }
+      ]
+    },
+    {
+      "anime": "Dragon Ball Z",
+      "frases": [
+        {
+          "texto": "O poder vem em resposta a uma necessidade, não a um desejo.",
+          "categoria": "motivacional",
+          "autor": "Goku"
+        },
+        {
+          "texto": "Mesmo que a vida seja cheia de dor, nunca desista.",
+          "categoria": "motivacional",
+          "autor": "Vegeta"
+        },
+        {
+          "texto": "Você é minha única fraqueza e minha maior força.",
+          "categoria": "amor",
+          "autor": "Vegeta"
+        },
+        {
+          "texto": "Eu lutaria mil batalhas se fosse para te proteger.",
+          "categoria": "amor",
+          "autor": "Gohan"
+        },
+        {
+          "texto": "Eu não sou preguiçoso, só estou carregando meu Ki!",
+          "categoria": "engraçada",
+          "autor": "Goku"
+        }
+      ]
+    },
+    {
+      "anime": "Attack on Titan",
+      "frases": [
+        {
+          "texto": "Se você ganhar, você vive. Se perder, você morre. Se não lutar, \nnão pode vencer!",
+          "categoria": "motivacional",
+          "autor": "Eren Yeager"
+        },
+        {
+          "texto": "Uma pessoa que não pode sacrificar nada, não pode mudar nada.",
+          "categoria": "motivacional",
+          "autor": "Armin Arlert"
+        },
+        {
+          "texto": "Mesmo em um mundo cruel, ainda quero segurar sua mão.",
+          "categoria": "amor",
+          "autor": "Mikasa Ackerman"
+        },
+        {
+          "texto": "Enquanto você existir, eu nunca estarei sozinho.",
+          "categoria": "amor",
+          "autor": "Eren Yeager"
+        },
+        {
+          "texto": "Eu não sou pequeno, só estou em versão portátil!",
+          "categoria": "engraçada",
+          "autor": "Levi Ackerman"
+        }
+      ]
+    },
+    {
+      "anime": "Fullmetal Alchemist",
+      "frases": [
+        {
+          "texto": "Um coração forte é a verdadeira fonte de poder.",
+          "categoria": "motivacional",
+          "autor": "Edward Elric"
+        },
+        {
+          "texto": "Nada é perfeito. O mundo não é perfeito, mas ele está lá para nós, \ntentando ao máximo... isso é o que o torna tão bonito.",
+          "categoria": "motivacional",
+          "autor": "Roy Mustang"
+        },
+        {
+          "texto": "Mesmo que eu perca tudo, se eu tiver você ao meu lado, \nserei completo.",
+          "categoria": "amor",
+          "autor": "Winry Rockbell"
+        },
+        {
+          "texto": "O amor é a única alquimia que não precisa de troca equivalente.",
+          "categoria": "amor",
+          "autor": "Edward Elric"
+        },
+        {
+          "texto": "Eu não sou baixo, estou em forma compacta!",
+          "categoria": "engraçada",
+          "autor": "Edward Elric"
+        }
+      ]
+    }
+  ]
+}
