@@ -86,6 +86,4 @@ class application(): # classe da aplicação principal
         self.btn = ctk.CTkButton(self.root,text="Gerar", width=200, command=self.rodar).pack(pady=10) # botão para gerar a frase
 
 
-
-
 application() # chama a classe application
